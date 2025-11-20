@@ -1,3 +1,4 @@
-git clone https://github.com/Ada123-a/ComfyUI-Kandinsky.git
+git clone https://github.com/TheLocalLab/ComfyUI-Kandinsky-GGUF.git
 
 pip install -r requirements.txt
+
