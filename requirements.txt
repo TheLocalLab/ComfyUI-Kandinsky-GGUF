@@ -3,4 +3,4 @@ omegaconf
 bitsandbytes
 gguf
 omegaconf
-difusers
+diffusers
