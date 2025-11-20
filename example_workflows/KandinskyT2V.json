@@ -1,0 +1,630 @@
+{
+  "id": "f9e64a63-452c-4f04-b916-421bdd702b7f",
+  "revision": 0,
+  "last_node_id": 58,
+  "last_link_id": 87,
+  "nodes": [
+    {
+      "id": 16,
+      "type": "CLIPLoader",
+      "pos": [
+        -2311.3514926088337,
+        -413.7388545314911
+      ],
+      "size": [
+        350,
+        120
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            26
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.65",
+        "Node name for S&R": "CLIPLoader",
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "clip_name": true,
+            "type": true,
+            "device": true
+          },
+          "version": "7.2.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "qwen_2.5_vl_7b_fp8_scaled.safetensors",
+        "qwen_image",
+        "default"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 15,
+      "type": "CLIPLoader",
+      "pos": [
+        -2315.670818699021,
+        -568.6429688213858
+      ],
+      "size": [
+        350,
+        110
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            24
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.65",
+        "Node name for S&R": "CLIPLoader",
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "clip_name": true,
+            "type": true,
+            "device": true
+          },
+          "version": "7.2.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "clip.safetensors",
+        "stable_diffusion",
+        "default"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 53,
+      "type": "KandinskyV5_VAELoader",
+      "pos": [
+        -2301.9535118036383,
+        -677.4080585644176
+      ],
+      "size": [
+        330.2120210724329,
+        58.56139297145137
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            83
+          ]
+        }
+      ],
+      "properties": {
+        "aux_id": "Ada123-a/ComfyUI-Kandinsky",
+        "ver": "a7b6a64a51760729bb2311f7b0f6780a67fb0dc6",
+        "Node name for S&R": "KandinskyV5_VAELoader"
+      },
+      "widgets_values": [
+        "hunyuan_video_vae.safetensors"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 42,
+      "type": "MarkdownNote",
+      "pos": [
+        -2821.1401849054505,
+        -952.7291037790164
+      ],
+      "size": [
+        480,
+        750
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "Model Links",
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "[Tutorial](https://github.com/wildminder/ComfyUI-Kandinsky\n)\n\n**put the models in a folder named kandinsky in the diffusion_models folder**\n\n| Model                               | Config Name              | Duration | Hugging Face Link |\n|:------------------------------------|:-------------------------|:--------:|:------------------|\n| Kandinsky SFT 5s       | `config_5s_sft.yaml`     | 5s       |🤗 [HF](https://huggingface.co/kandinskylab/Kandinsky-5.0-T2V-Lite-sft-5s/resolve/main/model/kandinsky5lite_t2v_sft_5s.safetensors) |\n| Kandinsky SFT 10s      | `config_10s_sft.yaml`    | 10s      |🤗 [HF](https://huggingface.co/kandinskylab/Kandinsky-5.0-T2V-Lite-sft-10s/resolve/main/model/kandinsky5lite_t2v_sft_10s.safetensors) |\n| Kandinsky pretrain 5s  | `config_5s_pretrain.yaml`| 5s       |🤗 [HF](https://huggingface.co/kandinskylab/Kandinsky-5.0-T2V-Lite-pretrain-5s/resolve/main/model/kandinsky5lite_t2v_pretrain_5s.safetensors) |\n| Kandinsky pretrain 10s | `config_10s_pretrain.yaml`| 10s      |🤗 [HF](https://huggingface.co/kandinskylab/Kandinsky-5.0-T2V-Lite-pretrain-10s/resolve/main/model/kandinsky5lite_t2v_pretrain_10s.safetensors) |\n| Kandinsky no-CFG 5s    | `config_5s_nocfg.yaml`   | 5s       |🤗 [HF](https://huggingface.co/kandinskylab/Kandinsky-5.0-T2V-Lite-nocfg-5s/resolve/main/model/kandinsky5lite_t2v_nocfg_5s.safetensors) |\n| Kandinsky no-CFG 10s   | `config_10s_nocfg.yaml`  | 10s      |🤗 [HF](https://huggingface.co/kandinskylab/Kandinsky-5.0-T2V-Lite-nocfg-10s/resolve/main/model/kandinsky5lite_t2v_nocfg_10s.safetensors) |\n| Kandinsky distill 5s   | `config_5s_distil.yaml`  | 5s       |🤗 [HF](https://huggingface.co/kandinskylab/Kandinsky-5.0-T2V-Lite-distilled16steps-5s/resolve/main/model/kandinsky5lite_t2v_distilled16steps_5s.safetensors) |\n| Kandinsky distill 10s  | `config_10s_distil.yaml` | 10s      |🤗 [HF](https://huggingface.co/kandinskylab/Kandinsky-5.0-T2V-Pro-sft-5s/resolve/main/model/kandinsky5pro_t2v_sft_5s.safetensors) |\n| Kandinsky t2v pro 5s  | `config_5s_t2v_pro_20b.yaml` | 5s      |🤗 [HF](https://huggingface.co/kandinskylab/Kandinsky-5.0-T2V-Lite-distilled16steps-10s/resolve/main/model/kandinsky5lite_t2v_distilled16steps_10s.safetensors) |\n| Kandinsky i2v 5s  | `config_5s_sft.yaml` | 5s      |🤗 [HF](https://huggingface.co/ai-forever/Kandinsky-5.0-I2V-Lite-5s/resolve/main/model/kandinsky5lite_i2v_5s.safetensors) |\n\nYou can also use [ggufs](https://huggingface.co/Ada321/Kandinsky-5.0-T2V-Pro-sft-5s-Q4_K_S.gguf/resolve/main/kandinsky5Pro_t2v_sft_5s-Q4_K_S.gguf), just select them.\n\n\n**VAE**\n- [hunyuan_video_vae.safetensors](https://huggingface.co/hunyuanvideo-community/HunyuanVideo/resolve/main/vae/diffusion_pytorch_model.safetensors)\n\n**Text Encoder**   \n- [clip-vit-large-patch14](https://huggingface.co/openai/clip-vit-large-patch14/resolve/main/model.safetensors)\n- [qwen_2.5_vl_7b_fp8_scaled.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI/resolve/main/split_files/text_encoders/qwen_2.5_vl_7b_fp8_scaled.safetensors)\nFile save location\n\n```\nComfyUI/\n├───📂 models/\n│   ├───📂 diffusion_models/\n│   │   └─── 📂 kandinsky/\n│   │         └───kandinsky_whatever.safetensors\n│   ├───📂 text_encoders/\n│   │   ├─── clip-vit-large-patch14\n│   │   └─── qwen_2.5_vl_7b_fp8_scaled.safetensors \n│   └───📂 vae/\n│       └── hunyuan_vae.safetensors\n```"
+      ],
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 11,
+      "type": "KandinskyV5_Loader",
+      "pos": [
+        -2306.6236535554635,
+        -920.6056120528959
+      ],
+      "size": [
+        342.89125215398985,
+        178
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            18
+          ]
+        }
+      ],
+      "properties": {
+        "aux_id": "wildminder/ComfyUI-Kandinsky",
+        "ver": "52b747720d7c6ab7c00be0af69228c78df8d8d01",
+        "Node name for S&R": "KandinskyV5_Loader",
+        "cnr_id": "ComfyUI-Kandinsky",
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "variant": true,
+            "use_magcache": true
+          },
+          "version": "7.2.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "sft_5s",
+        "kandinsky/kandinsky5lite_t2v_sft_5s.safetensors",
+        true,
+        0.04,
+        0,
+        "off"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 13,
+      "type": "EmptyKandinskyV5_Latent",
+      "pos": [
+        -2311.7549345976477,
+        -229.24763639941767
+      ],
+      "size": [
+        350,
+        130
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            77
+          ]
+        }
+      ],
+      "properties": {
+        "aux_id": "wildminder/ComfyUI-Kandinsky",
+        "ver": "52b747720d7c6ab7c00be0af69228c78df8d8d01",
+        "Node name for S&R": "EmptyKandinskyV5_Latent",
+        "cnr_id": "ComfyUI-Kandinsky",
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "width": true,
+            "height": true,
+            "time_length": true,
+            "batch_size": true
+          },
+          "version": "7.2.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        768,
+        512,
+        5,
+        1
+      ],
+      "color": "#233",
+      "bgcolor": "#355"
+    },
+    {
+      "id": 12,
+      "type": "KandinskyV5_TextEncode",
+      "pos": [
+        -1931.150911148092,
+        -503.66691541046987
+      ],
+      "size": [
+        360,
+        430
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 24
+        },
+        {
+          "name": "qwen_vl",
+          "type": "CLIP",
+          "link": 26
+        }
+      ],
+      "outputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "links": [
+            16
+          ]
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "links": [
+            17
+          ]
+        }
+      ],
+      "properties": {
+        "aux_id": "wildminder/ComfyUI-Kandinsky",
+        "ver": "52b747720d7c6ab7c00be0af69228c78df8d8d01",
+        "Node name for S&R": "KandinskyV5_TextEncode",
+        "cnr_id": "ComfyUI-Kandinsky",
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "text": true,
+            "negative_text": true,
+            "content_type": true
+          },
+          "version": "7.2.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "a blonde woman sitting in a chair drinking cofee",
+        "Vibrant colors, overexposure, blurred details, subtitles, artwork, painting, still image, overall grayness, worst quality, low quality, JPEG compression, ugly, mutilated, extra fingers, deformed, disfigured, malformed limbs, fused fingers, still image, cluttered background, crowded background, walking backwards",
+        "video"
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 14,
+      "type": "KandinskyV5_Sampler",
+      "pos": [
+        -1928.1128254557582,
+        -1054.3552874643221
+      ],
+      "size": [
+        365.5849601630707,
+        505.49001260828913
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 18
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 16
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 17
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 77
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            81
+          ]
+        }
+      ],
+      "properties": {
+        "aux_id": "wildminder/ComfyUI-Kandinsky",
+        "ver": "52b747720d7c6ab7c00be0af69228c78df8d8d01",
+        "Node name for S&R": "KandinskyV5_Sampler",
+        "cnr_id": "ComfyUI-Kandinsky",
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "seed": true,
+            "steps": true,
+            "cfg": true,
+            "scheduler_scale": true
+          },
+          "version": "7.2.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        196864619199408,
+        "fixed",
+        50,
+        5,
+        10,
+        true,
+        10
+      ]
+    },
+    {
+      "id": 52,
+      "type": "KandinskyV5_VAEDecode",
+      "pos": [
+        -1550.5010122079186,
+        -1059.4758760588938
+      ],
+      "size": [
+        234.0546875,
+        150
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 83
+        },
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 81
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            82
+          ]
+        }
+      ],
+      "properties": {
+        "aux_id": "Ada123-a/ComfyUI-Kandinsky",
+        "ver": "a7b6a64a51760729bb2311f7b0f6780a67fb0dc6",
+        "Node name for S&R": "KandinskyV5_VAEDecode"
+      },
+      "widgets_values": [
+        true,
+        16,
+        64,
+        64
+      ]
+    },
+    {
+      "id": 43,
+      "type": "VHS_VideoCombine",
+      "pos": [
+        -1549.562179572144,
+        -865.9298646687464
+      ],
+      "size": [
+        779.6425358629333,
+        859.9330132989332
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 82
+        },
+        {
+          "name": "audio",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": null
+        },
+        {
+          "name": "meta_batch",
+          "shape": 7,
+          "type": "VHS_BatchManager",
+          "link": null
+        },
+        {
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Filenames",
+          "type": "VHS_FILENAMES",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-videohelpersuite",
+        "ver": "1.7.7",
+        "Node name for S&R": "VHS_VideoCombine"
+      },
+      "widgets_values": {
+        "frame_rate": 24,
+        "loop_count": 0,
+        "filename_prefix": "AnimateDiff",
+        "format": "video/nvenc_h264-mp4",
+        "pix_fmt": "yuv420p",
+        "bitrate": 10,
+        "megabit": true,
+        "save_metadata": true,
+        "pingpong": false,
+        "save_output": true,
+        "videopreview": {
+          "hidden": false,
+          "paused": false,
+          "params": {
+            "filename": "AnimateDiff_00439.mp4",
+            "subfolder": "",
+            "type": "output",
+            "format": "video/nvenc_h264-mp4",
+            "frame_rate": 24,
+            "workflow": "AnimateDiff_00439.png",
+            "fullpath": "/home/ada/AI/ComfyUI/output/AnimateDiff_00439.mp4"
+          }
+        }
+      }
+    }
+  ],
+  "links": [
+    [
+      16,
+      12,
+      0,
+      14,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      17,
+      12,
+      1,
+      14,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      18,
+      11,
+      0,
+      14,
+      0,
+      "MODEL"
+    ],
+    [
+      24,
+      15,
+      0,
+      12,
+      0,
+      "CLIP"
+    ],
+    [
+      26,
+      16,
+      0,
+      12,
+      1,
+      "CLIP"
+    ],
+    [
+      77,
+      13,
+      0,
+      14,
+      3,
+      "LATENT"
+    ],
+    [
+      81,
+      14,
+      0,
+      52,
+      1,
+      "LATENT"
+    ],
+    [
+      82,
+      52,
+      0,
+      43,
+      0,
+      "IMAGE"
+    ],
+    [
+      83,
+      53,
+      0,
+      52,
+      0,
+      "VAE"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 2,
+      "title": "Model",
+      "bounding": [
+        -2320,
+        -990,
+        373.7464796752147,
+        915.2166816076515
+      ],
+      "color": "#3f789e",
+      "font_size": 24,
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.8140274938684241,
+      "offset": [
+        2890.1561468398354,
+        1121.2331844587695
+      ]
+    },
+    "frontendVersion": "1.28.8",
+    "ue_links": [],
+    "links_added_by_ue": [],
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true
+  },
+  "version": 0.4
+}

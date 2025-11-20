@@ -1,0 +1,6 @@
+tqdm
+omegaconf
+bitsandbytes
+gguf
+omegaconf
+difusers

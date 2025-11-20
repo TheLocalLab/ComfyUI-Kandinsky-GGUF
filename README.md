@@ -1,2 +1,3 @@
-# ComfyUI-Kandinsky-GGUF
-A fork of Ada123-a’s ComfyUI-Kandinsky nodes for Kandinsky 5 DiT. Enables high-quality video generation from text (T2V) and images (I2V) with advanced text-guided controls.
+git clone https://github.com/Ada123-a/ComfyUI-Kandinsky.git
+
+pip install -r requirements.txt
